@@ -1,0 +1,57 @@
+.DS_Store
+__MACOSX/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs and reports
+*.log
+logs/
+coverage.xml
+htmlcov/
+.coverage
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Docker
+docker-compose.override.yml
+
+# Migrations
+# (keep alembic versions)
+# ignore local SQLite files
+*.db
+
+# Testing
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+
+# Miscellaneous
+*.sqlite3
+alembic/versions
